@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+dist/
+out/
+refs/
+ref/
+work/
+runtime/
+player/
+data/
+
+# Never commit user/source data
+src/app/TVBox/data/
+src/app/TVBox/订阅.txt

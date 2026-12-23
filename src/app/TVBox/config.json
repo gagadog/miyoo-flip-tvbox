@@ -1,0 +1,9 @@
+{
+  "package": "com.miyooflip.tvbox",
+  "label": "TVBox 影视",
+  "label.ch.lang": "TVBox影视",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "TVBox 影视聚合（轻量原生界面）：MacCMS 源、TVBox 订阅/多仓、RKMPP 硬解与中文输入法"
+}

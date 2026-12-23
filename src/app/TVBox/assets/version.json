@@ -1,0 +1,11 @@
+{
+  "name": "TVBox Flip",
+  "version": "2.4.0",
+  "player": "mpv 0.34 + Kodi FFmpeg 4.4 RKMPP",
+  "hwdec": "rkmpp-copy",
+  "ui": "native QtWidgets (PyQt5 QtCore/QtGui/QtWidgets, no QtWebEngine)",
+  "runtime": "trimmed Widgets-only PyQt5 runtime (~95MB source, ~36MB gzip)",
+  "ime": "QtBrowser Keyboard + pinyin.json",
+  "input": "miyoo-inputd Unix socket, virtual focus navigation",
+  "notes": "Hardware decode libraries are the user's Kodi package FFmpeg (h264_rkmpp/hevc_rkmpp). Kodi FFmpeg has no TLS, so HTTPS media uses localhost MediaProxy."
+}

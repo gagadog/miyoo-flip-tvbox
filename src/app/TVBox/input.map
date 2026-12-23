@@ -1,0 +1,14 @@
+left_x=ABS_X
+left_y=ABS_Y
+right_x=ABS_RX
+right_y=ABS_RY
+btn_a=BTN_EAST
+btn_b=BTN_SOUTH
+btn_x=BTN_NORTH
+btn_y=BTN_WEST
+btn_l1=BTN_TL
+btn_r1=BTN_TR
+btn_l2=BTN_TL2
+btn_r2=BTN_TR2
+btn_select=BTN_SELECT
+btn_start=BTN_START
